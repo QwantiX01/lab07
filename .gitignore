@@ -3,6 +3,9 @@ dist/
 build/
 .env
 server/data.json
+.idea/
+.vscode/
+.vscode
 .DS_Store
 .idea/
 .vscode/
@@ -13,4 +16,5 @@ coverage/
 /.vite
 /.cache
 *.log
+HOW_TO_PASS.txt
 .node_modules/**
